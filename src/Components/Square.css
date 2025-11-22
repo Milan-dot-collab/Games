@@ -1,0 +1,36 @@
+/* Square.css */
+
+.square {
+  width: 90px;
+  height: 90px;
+  font-size: 2.4rem;
+  font-weight: 700;
+  border-radius: 16px;
+  border: 2px solid #1f2937;
+  background: radial-gradient(circle at top left, #ffffff, #e5e7eb);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    background 0.15s ease,
+    border-color 0.15s ease;
+}
+
+.square:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.25);
+  background: radial-gradient(circle at top left, #f9fafb, #e5e7eb);
+}
+
+/* Winning squares: highlight + underline above */
+.square--winning {
+  background: #fef3c7;
+  border-color: #f59e0b;
+  box-shadow: 0 0 16px rgba(245, 158, 11, 0.7);
+  /* "Underline above" effect */
+  border-top: 4px solid #f97316;
+}
